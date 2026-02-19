@@ -225,9 +225,7 @@ checksum = "48c757948c5ede0e46177b7add2e67155f70e33c07fea8284df6576da70b3719"
 
 [[package]]
 name = "fp2"
-version = "0.5.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eee56976a12f2987d370f803ac6f00d7aaeda38c0b24b354fb6502814988d0df"
+version = "0.3.0"
 dependencies = [
  "rand_core",
 ]
